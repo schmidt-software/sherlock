@@ -4,7 +4,6 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Carbonmade
 Chatujme.cz
 Codolio
 DeviantArt
@@ -15,6 +14,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -26,9 +26,7 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -44,3 +42,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
