@@ -1,11 +1,10 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Blogger
+Carbonmade
 Chatujme.cz
 Codolio
 DeviantArt
@@ -40,5 +39,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
