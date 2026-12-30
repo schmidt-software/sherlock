@@ -3,10 +3,13 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
 Championat
 Chatujme.cz
 Codecademy
 Codolio
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -43,4 +46,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
