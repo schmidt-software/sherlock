@@ -3,7 +3,8 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+BabyRu
+Carbonmade
 Championat
 Chatujme.cz
 Codecademy
@@ -19,6 +20,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -35,6 +37,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -44,4 +47,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
